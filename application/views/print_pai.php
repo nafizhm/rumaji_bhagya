@@ -24,7 +24,7 @@ body,td,th {
 </style>
 <table width="100%" border="0">
   <tr>
-    <td width="20%"><img src="<?php echo $this->config->item('assets');?>/img/logo.jpg" alt="" /></td>
+    <td width="20%"><img src="<?php echo 'data:image/png;base64,' . base64_encode(file_get_contents(FCPATH . 'assets/img/bhagya-print.png')); ?>" alt="Bhagya Group" style="width: 90px; height: 77.4px; position: relative; top: -5px;" /></td>
     <td align="center" width="40%"><h1><u>PERSETUJUAN ANGGARAN INTERNAL</u></h1><h2>No : <?php echo $txt_nodok; ?> </h2></td>
     <td width="20%">&nbsp;</td>
   </tr>
@@ -162,7 +162,7 @@ body,td,th {
 <p style="page-break-after: always;">&nbsp;</p>
 <table width="100%" border="0">
   <tr>
-    <td width="20%"><img src="<?php echo $this->config->item('assets');?>/img/logo.jpg" alt="" /></td>
+    <td width="20%"><img src="<?php echo 'data:image/png;base64,' . base64_encode(file_get_contents(FCPATH . 'assets/img/bhagya-print.png')); ?>" alt="Bhagya Group" style="width: 90px; height: 77.4px; position: relative; top: -5px;" /></td>
     <td align="center" width="40%"><h1><u>PERSETUJUAN ANGGARAN INTERNAL</u></h1>      <h2>No : <?php echo $txt_nodok; ?> </h2></td>
     <td width="20%">&nbsp;</td>
   </tr>

@@ -18,7 +18,7 @@
 </style>
 <table width="100%" border="0">
   <tr>
-    <td width="20%"><img src="<?php echo $this->config->item('assets'); ?>/img/logo.jpg" alt="" /></td>
+    <td width="20%"><img src="<?php echo 'data:image/png;base64,' . base64_encode(file_get_contents(FCPATH . 'assets/img/bhagya-print.png')); ?>" alt="Bhagya Group" style="width: 90px; height: 77.4px; position: relative; top: -5px;" /></td>
     <td align="center" width="40%">
       <h2 style="margin-bottom: 0px;">SURAT PEMESANAN RUMAH</h2>
       <?php if ($row_sprh->jenis !== "Subsidi") : ?>
